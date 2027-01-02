@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Meets_Experience__c</fullName>
+    <description>Automatically checks whether the candidate&apos;s total experience meets the minimum experience required for the job opening.</description>
+    <formula>Candidate__r.Total_Experience__c &gt;= Job_Opening__r.Min_Experience__c</formula>
+    <formulaTreatBlanksAs>BlankAsZero</formulaTreatBlanksAs>
+    <inlineHelpText>Displays TRUE if the candidate meets or exceeds the job&apos;s minimum experience requirement; otherwise, displays FALSE.</inlineHelpText>
+    <label>Meets Experience</label>
+    <trackTrending>false</trackTrending>
+    <type>Checkbox</type>
+</CustomField>

@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Hiring_Manager__c</fullName>
+    <deleteConstraint>SetNull</deleteConstraint>
+    <description>Stores the hiring manager responsible for recruiting candidates for this client&apos;s job openings</description>
+    <inlineHelpText>Select the user who manages hiring for this client. This user will receive access to the client&apos;s job openings</inlineHelpText>
+    <label>Hiring Manager</label>
+    <referenceTo>User</referenceTo>
+    <relationshipName>Accounts</relationshipName>
+    <required>false</required>
+    <trackFeedHistory>false</trackFeedHistory>
+    <type>Lookup</type>
+</CustomField>

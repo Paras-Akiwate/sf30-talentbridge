@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Profile_Score__c</fullName>
+    <description>Calculates a candidate&apos;s profile completeness score based on email, phone number, total experience, and whether the candidate has submitted at least one application</description>
+    <externalId>false</externalId>
+    <inlineHelpText>A score between 0 and 100 indicating profile completeness. Each completed criterion adds 25 points. The score is calculated automatically using Queueable Apex</inlineHelpText>
+    <label>Profile Score</label>
+    <precision>3</precision>
+    <required>false</required>
+    <scale>0</scale>
+    <trackTrending>false</trackTrending>
+    <type>Number</type>
+    <unique>false</unique>
+</CustomField>
