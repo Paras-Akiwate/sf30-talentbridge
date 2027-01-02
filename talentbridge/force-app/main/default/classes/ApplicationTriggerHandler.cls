@@ -1,3 +1,5 @@
+
+// Handles application trigger operations for the TalentBridge recruitment app.
 public with sharing class ApplicationTriggerHandler {
 
     public static void blockDuplicates(List<Application__c> incoming) {
